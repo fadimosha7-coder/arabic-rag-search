@@ -1,0 +1,490 @@
+{
+ "questions": [
+  {
+   "chunk_id": 322,
+   "question": "ما هي الميزة التي موجودة في جميع انظمة ملفات لينكس",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 120,
+   "question": "لماذا مستخدمي الايفون اقل احتمالا للشراء عبر التطبيق",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 197,
+   "question": "متى صاغ مصطلح انترنت الاشياء بشكل مستقل",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 206,
+   "question": "كيف ساهم انترنت الاشياء في التشخيص الطبي",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 319,
+   "question": "ما هي النظم الموزعة",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 295,
+   "question": "ما هو الاثر المتوقع للواقع المعزز على حياتنا في المستقبل",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 236,
+   "question": "كيف يجب ان تكون الخطوات المشروطة في الخوارزمية",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 156,
+   "question": "من يستطيع التعامل مع البيانات الضخمة",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": []
+  },
+  {
+   "chunk_id": 332,
+   "question": "ما وظيفة file system",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [
+    322
+   ]
+  },
+  {
+   "chunk_id": 384,
+   "question": "لاي غرض تستخدم الانظمة السحابية الخاصة",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [
+    380,
+    367
+   ]
+  },
+  {
+   "chunk_id": 239,
+   "question": "ما هو التمثيل المصور للخوارزمية الذي يوضح خطوات حل المشكلة من البداية للنهاية",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": []
+  },
+  {
+   "chunk_id": 392,
+   "question": "ماذا يتم فعله اذا كانت طلبات الزبون متعارضة اثناء كتابة وثيقة الشروط",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": []
+  },
+  {
+   "chunk_id": 49,
+   "question": "ما هي المكونات الثلاثة الرئيسية الثلاثة التي تتكون منها الخلية العصبية",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": []
+  },
+  {
+   "chunk_id": 406,
+   "question": "ما هي الامثلة على الخطط الذكاء الاصطناعي الاكاديمي",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [
+    438,
+    416,
+    414
+   ]
+  },
+  {
+   "chunk_id": 444,
+   "question": "ما هو الإجراء الذي تقوم به مرحلة معالجة الإشارة قبل بدء التعرف لإزالة التشويش",
+   "type": "m",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": []
+  },
+  {
+   "chunk_id": 465,
+   "question": "كم عدد الطبقات التي كانت في الشبكة العصبية المتكررة",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [
+    453,
+    477,
+    460
+   ]
+  },
+  {
+   "chunk_id": 54,
+   "question": "ما هو الإطار الذي يعتمد عليه البعض في محاكاة عمليات الدماغ ضمن الشبكات الحيوية",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": []
+  },
+  {
+   "chunk_id": 278,
+   "question": "كيف يمكن لتقنية شاشات العرض اللمسية ان تقدم فائدة عملية للمكفوفين",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [
+    320,
+    120,
+    503
+   ]
+  },
+  {
+   "chunk_id": 128,
+   "question": "ما هي المسؤولية التي يجب ان تتحملها الشركات تجاه البيانات الضخمة",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [
+    364,
+    156,
+    145
+   ]
+  },
+  {
+   "chunk_id": 65,
+   "question": "ما هي ابرز الشبكات التي ساهمت كأول المحاولات المؤثرة في مجال الربط بين الذكاء الاصطناعي وعلم النفس المعرفي",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.5
+  },
+  {
+   "chunk_id": 350,
+   "question": "كيف تساهم الحوسبة السحابية في تبسيط التعامل مع التفاصيل المعقدة والصلاحيات للمستخدم",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [
+    371,
+    367,
+    362
+   ],
+   "own": 0.3
+  },
+  {
+   "chunk_id": 214,
+   "question": "كيف تهدف انترنت الاشياء الصناعية الى تحسين سلامة وامن المصنع",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.89
+  },
+  {
+   "chunk_id": 325,
+   "question": "على ماذا يعتمد الحاسوب الشبكي بشكل اساسي بدلا من الاعتماد على قوة المعالجة المحلية",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.5
+  },
+  {
+   "chunk_id": 96,
+   "question": "اي من المجالات يهدف الى فهم الأسئلة والإجابة عليها بشكل الي",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.62
+  },
+  {
+   "chunk_id": 9,
+   "question": "ما هي المدينة التي شهدت خسارة غاري اام الحاسوب",
+   "type": "g",
+   "split": "dev",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.5
+  },
+  {
+   "chunk_id": 83,
+   "question": "ما هو الجزء الذي يهتم بعلاقة الكلمات ببعضها البعض ويعتمد على المعلومات الصرفية",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.9
+  },
+  {
+   "chunk_id": 250,
+   "question": "ما هو العام الذي تم فيه إنشاء مفهوم اجهزة الكمبيوتر المخزنة في البرنامج",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.78
+  },
+  {
+   "chunk_id": 2,
+   "question": "ما هو نوع الذكاء الاصطناعي الذي شهد تطورا متسارعا في العقود الاخيرة",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    411,
+    409,
+    405
+   ],
+   "own": 0.25
+  },
+  {
+   "chunk_id": 468,
+   "question": "في اي عام اصبحت الشبكة حالة قوية في التنبؤ ببنية البروتين",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.88
+  },
+  {
+   "chunk_id": 426,
+   "question": "كيف يرى اصحاب الحقوق تدريب الذكاء الاصطناعي التوليدي على محتواهم",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.89
+  },
+  {
+   "chunk_id": 480,
+   "question": "ما هو البديل الذي يعد مناسبا للتطبيقات التي يصعب فيها استخدام البرمجة القائمة على القواعد",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    367
+   ],
+   "own": 0.45
+  },
+  {
+   "chunk_id": 265,
+   "question": "لماذا تكون بعض لغات البرمجة اكثر عرضة للاخطاء مقارنة بغيرها",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.56
+  },
+  {
+   "chunk_id": 68,
+   "question": "على ماذا يتم تنفيذ التجميع العكسي لتحسين كفاءته بشكل ملحوظ",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.44
+  },
+  {
+   "chunk_id": 453,
+   "question": "الى ماذا تشير كلمة عميق في مصطلح التعلم العميق",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.71
+  },
+  {
+   "chunk_id": 488,
+   "question": "كيف يؤثر انتشار الانترنت على السياسات الرقابية التي تفرضها الحكومة",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    227,
+    137,
+    11
+   ],
+   "own": 0.25
+  },
+  {
+   "chunk_id": 297,
+   "question": "ما هو الهدف من انشاء ثلاثة مستويات من التجريد في قواعد البيانات",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.86
+  },
+  {
+   "chunk_id": 37,
+   "question": "ما هي القيود التي كان الباحثون ياخذونها بعين الاعتبار عند تصميم الخوارزميات",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    388,
+    335,
+    295
+   ],
+   "own": 0.33
+  },
+  {
+   "chunk_id": 425,
+   "question": "ما هو الهدف الاساسي من اصدار اللوائح المؤقتة لخدمات الذكاء الاصطناعي التوليدي في الصين",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.5
+  },
+  {
+   "chunk_id": 126,
+   "question": "ما هو السبب الرئيسي الذي يدفع المؤسسات للاتجاه نحو مجموعات البيانات الضخمة",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    157,
+    426,
+    414
+   ],
+   "own": 0.33
+  },
+  {
+   "chunk_id": 414,
+   "question": "ما هي ابرز التطبيقات التي يستخدم فيها الذكاء الاصطناعي التوليدي لانتاج اعمال بصرية",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.8
+  },
+  {
+   "chunk_id": 182,
+   "question": "كيف تقوم الذراع الروبوتية بتنظيم عملها بناء على التفاعلات الخارجية",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    418,
+    378,
+    274
+   ],
+   "own": 0.33
+  },
+  {
+   "chunk_id": 220,
+   "question": "على ماذا يتم بناء تقديم العروض الخاصة للمتسوقين داخل المدينة",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.78
+  },
+  {
+   "chunk_id": 79,
+   "question": "لماذا تواجه انظمة الذكاء الاصطناعي صعوبة في تحديد المعنى الدقيق للكلمات التي يتغير معناها حسب السياق",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    434,
+    165,
+    29
+   ],
+   "own": 0.31
+  },
+  {
+   "chunk_id": 294,
+   "question": "ما هي الاداة التي تتيح تفاعل المستخدم مع الاجسام الافتراضية في بيئة الواقع المعزز",
+   "type": "g",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    277,
+    269,
+    276
+   ],
+   "own": 0.6
+  },
+  {
+   "chunk_id": 183,
+   "question": "ما هو المجال الذي تستخدم فيه منظومة دافنشي",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.6
+  },
+  {
+   "chunk_id": 273,
+   "question": "ماذا تحتوي الهواتف الذكية الى جانب المجسات لدعم تطبيقات الواقع المعزز",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.73
+  },
+  {
+   "chunk_id": 92,
+   "question": "ما هي اللغة التي اخرج بها البرنامج الملخص الخاص بالقصة",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    296,
+    253
+   ],
+   "own": 0.43
+  },
+  {
+   "chunk_id": 113,
+   "question": "ما هي الخوارزمية المستخدمة في كشف الحواف",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    101
+   ],
+   "own": 0.5
+  },
+  {
+   "chunk_id": 389,
+   "question": "ما هو السبب الذي ادى الى ظهور ازمة البرمجيات",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [],
+   "own": 0.83
+  },
+  {
+   "chunk_id": 31,
+   "question": "ما هو المفهوم الذي قدمه سيرل لتوضيح فكرة الذكاء الاصطناعي",
+   "type": "m",
+   "split": "test",
+   "extra_relevant": [],
+   "check": [
+    426,
+    191,
+    165
+   ],
+   "own": 0.43
+  }
+ ],
+ "skipped": []
+}
