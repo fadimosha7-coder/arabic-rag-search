@@ -5,7 +5,7 @@ import time
 import requests
 
 API = "https://ar.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "ArabicRAGStudy/0.1 (student project; contact: YOUR_CONTACT)"}
+HEADERS = {"User-Agent": "ArabicRAGStudy/0.1 (https://github.com/fadimosha7-coder)"}
 
 # Final list and order used in the experiments (two articles were replaced and appended at the end)
 TITLES = [
