@@ -1,3 +1,0 @@
-Built and evaluated three retrieval methods (BM25, multilingual-e5-base embeddings, hybrid RRF) over 20 Arabic Wikipedia articles (509 chunks), using 50 hand-written questions split into dev and test.
-Chose BM25 by a rule written before opening the test set (test Hit@5 0.88, 25 questions); documented the limits and an error analysis.
-Built a FastAPI search service with input validation, pytest tests, a Docker image and GitHub Actions CI.
